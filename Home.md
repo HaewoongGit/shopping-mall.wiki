@@ -1,1 +1,8 @@
-Welcome to the shopping-mall wiki!
+## 📌 사용한 기술
+Back-end
+Front-end
+
+
+## 📌 개선점
+
+## 📌 트러블슈팅
