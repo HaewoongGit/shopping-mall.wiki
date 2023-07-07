@@ -1,6 +1,6 @@
 ## 📌 사용한 기술
-Back-end
-Front-end
+- Back-end
+- Front-end
 
 
 ## 📌 개선점
