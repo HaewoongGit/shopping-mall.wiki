@@ -3,7 +3,7 @@
 프론트와 백엔드에 각각 cors를 적용해주었지만 오류가 발생했다.
 
 프론트에 적용한 cors 설정 코드
-```
+```javascript
 const httpLink = new HttpLink({
     uri: 'http://localhost:3000/graphql',
     fetchOptions: {
@@ -17,7 +17,7 @@ const httpLink = new HttpLink({
 <br>
 
 백엔드에 적용한 cors 설정 코드
-```
+```javascript
 app.enableCors({
         origin: "http://localhost:8080", // 요청을 보내는 클라이언트의 주소를 명시
         credentials: true,
@@ -36,7 +36,7 @@ app.enableCors({
 
 확인 결과 Apollo 서버를 사용하는 경우에는 app.module에서 아래의 설정을 해주어야 한다.
 
-```
+```javascript
 GraphQLModule.forRoot<ApolloDriverConfig>({
             cors: {
                 origin: "http://localhost:8080", // 요청을 보내는 클라이언트의 주소를 명시
