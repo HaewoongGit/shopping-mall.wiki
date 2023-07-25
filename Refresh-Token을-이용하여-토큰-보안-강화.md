@@ -2,6 +2,7 @@ JWT를 이용한 토큰 인증 방법은 토큰을 해킹 당하면 위험하다
 
 ### 코드
 ```javascript
+// 로그인 코드
 async login({ email, password, context }: IAuthServiceLogin): Promise<object> {
         const user = await this.userService.findOneByEmail({ email });
 
@@ -20,6 +21,7 @@ async login({ email, password, context }: IAuthServiceLogin): Promise<object> {
 위 처럼 로그인시 `setRefreshToken`를 호출하여 `Refresh Token`을 발급받아 저장한다.
 
 ```javascript
+// Refresh Token 발급 코드
 setRefreshToken({ user, res }: IAuthServiceSetRefreshToken): void {
         const refreshToken = this.jwtService.sign({ email: user.email, sub: user.userId }, { secret: process.env.JWT_REFRESH_KEY, expiresIn: "2w" });
 
@@ -30,6 +32,7 @@ setRefreshToken({ user, res }: IAuthServiceSetRefreshToken): void {
 
 
 ```javascript
+// 프론트 로그인 코드
 loginAndCheck(obj) {
             this.signIn(obj)
                 .then((res) => {
