@@ -3,7 +3,7 @@
 <img width="1123" alt="image" src="https://github.com/HaewoongGit/shopping-mall/assets/107612118/5354e509-2093-4e2a-a7f7-8107aa3c88c1">
 
 Dbeaver로 데이터를 확인해봤다.
-<img width="992" alt="image" src="https://github.com/HaewoongGit/shopping-mall/assets/107612118/1393c859-9afd-4983-85ff-cf87c726c4e8">
+![image](https://github.com/HaewoongGit/shopping-mall/assets/107612118/fb1492b1-479d-43bf-92e5-8dcc910598aa)
 
 원래 있던 테이블들은 다 없어지고 웬 README 테이블만 있었다..
 확인해봤다.
