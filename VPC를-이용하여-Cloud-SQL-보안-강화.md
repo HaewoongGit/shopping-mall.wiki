@@ -2,7 +2,7 @@
 그런데 사이트에 접속하니 상품이 아무것도 안보인다..
 <img width="1123" alt="image" src="https://github.com/HaewoongGit/shopping-mall/assets/107612118/5354e509-2093-4e2a-a7f7-8107aa3c88c1">
 
-Dbeaver로 데이터를 확인해봤다.
+Cloud SQL을 사용하므로 Dbeaver로 Cloud SQL에 접속하여 데이터를 확인해봤다.
 ![image](https://github.com/HaewoongGit/shopping-mall/assets/107612118/fb1492b1-479d-43bf-92e5-8dcc910598aa)
 
 원래 있던 테이블들은 다 없어지고 웬 README 테이블만 있었다..
